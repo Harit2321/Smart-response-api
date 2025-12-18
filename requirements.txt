@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langchain-huggingface
+sqlalchemy
+psycopg2-binary
+pydantic
+python-dotenv
+requests

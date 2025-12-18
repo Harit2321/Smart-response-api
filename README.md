@@ -31,14 +31,33 @@ Web search integration using SearchAPI.io.
 - `searchapi_search_simple()`: Performs web searches
 - Returns formatted results with title, link, and snippet
 
+## Requirements
+
+```
+fastapi
+uvicorn
+langchain-huggingface
+sqlalchemy
+psycopg2-binary
+pydantic
+python-dotenv
+requests
+```
+
 ## Setup
 
-1. Configure PostgreSQL database URL in `database.py`
-2. Set environment variables in `.env`:
-   - `SEARCHAPI_API_KEY`: Your SearchAPI.io API key
-   - HuggingFace credentials if needed
+1. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
 
-3. Install dependencies and run:
+2. Configure PostgreSQL database URL in `database.py`
+
+3. Set environment variables in `.env`:
+   - `SEARCHAPI_API_KEY`: Your SearchAPI.io API key
+   - `HUGGINGFACEHUB_API_TOKEN`: Your HuggingFace API token
+
+4. Run the application:
 ```bash
 uvicorn model_With_FastAPI:app --reload
 ```
